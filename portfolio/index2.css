@@ -1,0 +1,15 @@
+body {
+  text-align: center;
+}
+header {
+  text-align: left;
+}
+@media screen and (max-width: 1000px) {
+  img {
+    display: none;
+  }
+  body {
+    text-align: left;
+    font-size: small;
+  }
+}
